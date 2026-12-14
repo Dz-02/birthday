@@ -29,7 +29,7 @@ export function FamilyWishes() {
           whileInView={{ opacity: 1, y: 0, scale: 1 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
-          className="relative mx-auto mt-12 aspect-[4/3] max-w-3xl overflow-hidden rounded-[2rem] border border-gold/40 shadow-[0_40px_90px_rgba(8,3,16,0.65)]"
+          className="relative mx-auto mt-12 aspect-[3/4] max-w-md overflow-hidden rounded-[2rem] border border-gold/40 shadow-[0_40px_90px_rgba(8,3,16,0.65)]"
         >
           <motion.div
             initial={{ scale: 1.18 }}
@@ -42,8 +42,8 @@ export function FamilyWishes() {
               src={banner.src}
               alt={banner.alt}
               fill
-              sizes="(max-width: 768px) 92vw, 768px"
-              className="object-cover object-[50%_68%]"
+              sizes="(max-width: 768px) 92vw, 448px"
+              className="object-cover object-center"
             />
           </motion.div>
           <div className="absolute inset-0 bg-gradient-to-t from-night/70 via-transparent to-transparent" />

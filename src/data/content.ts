@@ -151,7 +151,7 @@ export const CHAPTERS: Chapter[] = [
         title: "Cheek to cheek",
         story:
           "You always lean in a little closer just as the camera clicks. Please never stop doing that.",
-        ratio: 4 / 5,
+        ratio: 9 / 16,
         focus: "50% 25%",
       },
       {

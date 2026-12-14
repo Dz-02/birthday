@@ -52,7 +52,7 @@ export function HeroSection({ opened }: { opened: boolean }) {
 
           <h1
             aria-label={NAMES.recipient}
-            className="text-shimmer mt-1 flex font-serif text-[5.5rem] font-bold leading-none sm:text-[8rem] lg:text-[9.5rem]"
+            className="mt-1 flex font-serif text-[5.5rem] font-bold leading-none sm:text-[8rem] lg:text-[9.5rem]"
           >
             {NAMES.recipient.split("").map((ch, i) => (
               <motion.span
@@ -60,7 +60,7 @@ export function HeroSection({ opened }: { opened: boolean }) {
                 aria-hidden
                 custom={i}
                 variants={letter}
-                className="inline-block"
+                className="text-shimmer inline-block pb-2"
               >
                 {ch}
               </motion.span>

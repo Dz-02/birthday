@@ -12,7 +12,7 @@ export function LoveNotesSection() {
         whileInView={{ opacity: 1, y: 0, clipPath: "inset(0% 0% 0% 0% round 2rem)" }}
         viewport={{ once: true, amount: 0.25 }}
         transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
-        className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-[2rem] border border-gold/40 shadow-[0_40px_100px_rgba(8,3,16,0.7)] sm:aspect-[3/4]"
+        className="relative mx-auto aspect-[9/16] max-w-sm overflow-hidden rounded-[2rem] border border-gold/40 shadow-[0_40px_100px_rgba(8,3,16,0.7)]"
       >
         <motion.div
           initial={{ scale: 1.2 }}
@@ -26,7 +26,7 @@ export function LoveNotesSection() {
             alt={FINALE.alt}
             fill
             sizes="(max-width: 768px) 92vw, 448px"
-            className="object-cover object-[50%_70%]"
+            className="object-cover object-center"
           />
         </motion.div>
         <div className="absolute inset-0 bg-gradient-to-t from-night/90 via-night/10 to-transparent" />

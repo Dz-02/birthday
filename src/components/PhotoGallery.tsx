@@ -1,8 +1,7 @@
 "use client";
 
-import { useRef } from "react";
 import Image from "next/image";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import { Heart } from "lucide-react";
 import { CHAPTERS, type Memory } from "@/data/content";
 
@@ -15,17 +14,10 @@ function MemoryRow({
   index: number;
   flip: boolean;
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"],
-  });
-  const y = useTransform(scrollYProgress, [0, 1], ["-7%", "7%"]);
   const tilt = flip ? 2.2 : -2.2;
 
   return (
     <div
-      ref={ref}
       className={`grid items-center gap-8 md:gap-14 ${
         flip ? "md:grid-cols-[1fr_1.05fr]" : "md:grid-cols-[1.05fr_1fr]"
       }`}
@@ -48,16 +40,14 @@ function MemoryRow({
           className="relative overflow-hidden bg-dusk"
           style={{ aspectRatio: memory.ratio }}
         >
-          <motion.div style={{ y }} className="absolute inset-x-0 -inset-y-[9%]">
-            <Image
-              src={memory.src}
-              alt={memory.alt}
-              fill
-              sizes="(max-width: 768px) 90vw, 400px"
-              className="object-cover"
-              style={{ objectPosition: memory.focus ?? "50% 50%" }}
-            />
-          </motion.div>
+          <Image
+            src={memory.src}
+            alt={memory.alt}
+            fill
+            sizes="(max-width: 768px) 90vw, 400px"
+            className="object-cover"
+            style={{ objectPosition: memory.focus ?? "50% 50%" }}
+          />
         </div>
         <p className="absolute inset-x-0 bottom-3 text-center font-script text-2xl text-[#6b4457] sm:bottom-4">
           {memory.title}
